@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Portfólio João</title>
+
+<style>
+
+body{
+    margin:0;
+    background:#121212;
+    color:white;
+    font-family:Arial;
+}
+
+header{
+    background:#1f1f1f;
+    padding:20px;
+    text-align:center;
+}
+
+header h1{
+    color:#ffde59;
+}
+
+section{
+    padding:40px;
+}
+
+.card{
+    background:#1e1e1e;
+    padding:20px;
+    margin-top:20px;
+    border-radius:15px;
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:scale(1.03);
+}
+
+button{
+    padding:10px 20px;
+    background:#ffde59;
+    border:none;
+    border-radius:10px;
+    cursor:pointer;
+    font-weight:bold;
+}
+
+footer{
+    text-align:center;
+    padding:20px;
+    background:#1f1f1f;
+}
+
+.fotoPerfil{
+    width:150px;
+    height:150px;
+
+    border-radius:50%;
+
+    object-fit:cover;
+
+    display:block;
+
+    margin:0 auto 20px auto;
+
+    border:4px solid #ffde59;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>João Pedro</h1>
+    <p>Desenvolvedor de Jogos e Programador</p>
+</header>
+
+<section>
+
+    <h2>Sobre Mim</h2>
+
+    <div class="card">
+
+        <img src="image.png" class="fotoPerfil">
+
+        <p>
+            Sou um programador de jogos digitais com foco em gameplay,
+            prototipagem e desenvolvimento em equipe, voltado à criação
+            de experiências interativas.
+        </p>
+
+    </div>
+
+    <h2>Projetos</h2>
+
+    <div class="card">
+
+        <h3>Jogos Desenvolvidos</h3>
+
+        <p>
+            Projetos desenvolvidos por mim ou participei.
+        </p>
+
+        <button onclick="abrirPortfolio()">
+            Portfólio
+        </button>
+
+    </div>
+
+    <div class="card">
+
+        <h3>Currículo</h3>
+
+        <p>
+            Meu currículo com experiências e qualificações.
+        </p>
+
+        <button onclick="abrirCurriculo()">
+            Currículo
+        </button>
+
+    </div>
+
+</section>
+
+<footer>
+    © 2026 - Meu Portfólio
+</footer>
+
+<script>
+
+function abrirPortfolio(){
+    window.open("https://jplindo1500.itch.io", "_blank");
+}
+
+function abrirCurriculo(){
+    window.open("Curriculo.pdf", "_blank");
+}
+
+</script>
+
+</body>
+</html>
